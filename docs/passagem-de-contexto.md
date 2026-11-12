@@ -1,0 +1,5 @@
+# Passagem de contexto
+
+Prioridade: resolver grupo D01 (Rodrigues II, Rodrigues III, Castro e Costa) sem mesclar; Pura Roça loja 1 versus loja 2; Ana Machado módulos 5/6; confirmar unidade Anglify. Confirmar identidade, canais e sinais datados antes de sondar. Diretórios não comprovam operação; ausência de evidência não significa fechamento. Cinco nomes revalidados em diretórios não têm atividade recente confirmada. Pesquisa original preserva a sequência e contradições históricas; valores atuais são os CSVs.
+
+Definições: identidade suficientemente verificada = correspondência de nome e endereço por fontes consistentes ou fonte própria vinculada; não equivale a atividade, compra ou identidade societária plena. Pesquisado sem confirmação inclui referência isolada, conflito e consultas sem resultado seguro. D01 e D02 são grupos de possível duplicidade, não duplicatas confirmadas. Não pesquisado = nenhuma consulta individual registrada. Vazio significa desconhecido. Dados de município e RA refletem o recorte geral e devem ser revalidados nos registros sem endereço.

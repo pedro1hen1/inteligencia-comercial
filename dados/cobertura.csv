@@ -1,0 +1,2 @@
+﻿id,pais,uf,municipio,regiao_administrativa,area,categorias,data_consulta,metodo,cobertura,limitacoes
+C001,Brasil,DF,Brasília,Planaltina,Mestre D’Armas e Estâncias I a V,"comércio, saúde, alimentação, serviços e materiais",2026-11-09,busca pública e diretórios,exploratória e parcial,Sem varredura sistemática; resultados podem incluir áreas próximas.

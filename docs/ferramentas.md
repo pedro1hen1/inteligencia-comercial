@@ -1,0 +1,3 @@
+# Ferramentas e skills
+
+Em 11/11/2026: navegador e busca pública disponíveis; GitHub CLI autenticado. Prospecting: verificação por fonte, identidade e data, sem scraping em massa; sua orientação de considerar site ausente como prospecto quente foi rejeitada por conflito com o contexto do usuário. Lead Research Assistant: investigar adequação e sinais, sem supor orçamento ou impor pontuação. Firecrawl Lead Research: requer CLI e FIRECRAWL_API_KEY; CLI não encontrada, nenhum uso ou despesa. Exa Agent e Apify não encontrados entre ferramentas; nenhuma execução paga. Google Maps Platform é orientação técnica, não conexão de dados. Busca pública produziu as evidências, não Firecrawl ou Exa.

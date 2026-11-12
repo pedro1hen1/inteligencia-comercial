@@ -1,0 +1,3 @@
+﻿id,estabelecimento_id,hipotese,pergunta,status,fonte_id
+O001,E018,Pode haver oportunidade de integração de pedidos.,Quais canais de pedido utiliza e há retrabalho?,hipotese_nao_validada,V037
+O002,E032,Pode existir oportunidade em coordenação de orçamentos entre unidades.,Como unidades acompanham orçamentos e entregas?,hipotese_nao_validada,V026
